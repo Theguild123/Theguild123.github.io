@@ -7,35 +7,80 @@
   <link rel="stylesheet" href="FrontPage/PortfolioCSS.css">
 </head>
 <body>
-    <div class="header">
-        <h1>Logan Scott | IT and Backend Developer</h1>
+
+  <header class="header">
+    <h1>Logan Scott</h1>
+    <p>IT and Backend Developer</p>
+  </header>
+  <div class="stripe"></div>
+
+  <main class="stage">
+    <span class="shape sq s1" aria-hidden="true"></span>
+    <span class="shape ci s2" aria-hidden="true"></span>
+    <span class="shape bar s3" aria-hidden="true"></span>
+    <span class="shape sq s4" aria-hidden="true"></span>
+    <span class="shape ci s5" aria-hidden="true"></span>
+    <span class="shape sq s6" aria-hidden="true"></span>
+    <span class="shape bar s7" aria-hidden="true"></span>
+    <span class="shape ci s8" aria-hidden="true"></span>
+
+    <div class="scene" aria-hidden="true">
+      <div class="box">
+        <div class="face front"  data-href="aboutme/aboutme.html">About Me</div>
+        <div class="face back"   data-href="resume/resume.html">Resume</div>
+        <div class="face right"  data-href="pastprojects/pastprojects.html">Past Projects</div>
+        <div class="face left"   data-href="skills/skills.html">Skills</div>
+        <div class="face top"    data-href="">Coming Soon</div>
+        <div class="face bottom" data-href="">Coming Soon</div>
+      </div>
     </div>
 
+    <div class="ground" aria-hidden="true"></div>
 
-  <br><br>
+    <p class="stage-hint">
+      <span class="hint-mouse">Drag to spin the cube. Right click a side to open it.</span>
+      <span class="hint-touch">Drag to spin the cube. Tap a side to open it.</span>
+    </p>
+  </main>
 
+  <section class="info">
 
-  <div class="scene">
-    <div class="box">
-      <div class="face front">About Me</div>
-      <div class="face back">Resume</div>
-      <div class="face right">Past Projects</div>
-      <div class="face left">Skills</div>
-      <div class="face top">Coming Soon</div>
-      <div class="face bottom">Coming Soon</div>
-    </div>
+    <article class="panel">
+      <h2>Welcome</h2>
+      <p>Welcome to my prototype portfolio! This is a work in progress, so please excuse any unfinished sections. I am currently working on adding more content and improving the overall design.</p>
+      <p>Thanks for visiting!</p>
+    </article>
+
+    <article class="panel">
+      <h2>How to explore</h2>
+      <ul>
+        <li>On a computer, drag the cube to spin it and right click a side to open it.</li>
+        <li>On a phone or tablet, swipe the cube to spin it and tap a side to open it.</li>
+        <li>Prefer plain links? Use the list next to this one.</li>
+      </ul>
+    </article>
+
+    <article class="panel">
+      <h2>Jump to</h2>
+      <ul class="jump">
+        <li><a href="aboutme/aboutme.html">About Me</a></li>
+        <li><a href="resume/resume.html">Resume</a></li>
+        <li><a href="pastprojects/pastprojects.html">Past Projects</a></li>
+        <li><a href="skills/skills.html">Skills</a></li>
+      </ul>
+    </article>
+
+  </section>
+
+  <div class="stripe"></div>
+  <footer class="footer">
+    <p>Logan Scott · Prototype portfolio</p>
+  </footer>
+
+  <div class="paperspleaselink">
+    <a href="https://theguild123.github.io/AMAssets/papersplease.html" target="_blank">Secret unfinished prototype!</a>
   </div>
-  <br><br><br><br><br><br><p id="output"></p><br><br><br><br><br><br><br><br><br>
+
   <script src="FrontPage/PortfolioScript.js"></script>
-
-<div class="popup">
-  
-  <p>Welcome to my prototype portfolio! This is a work in progress, so please excuse any unfinished sections. I am currently working on adding more content and improving the overall design.
-     Press right click on the side of the cube you would like to explore. Thanks for visiting! 
-    <br><br> Press Enter to close this Dialog Box!</p>
-</div>
-<div class="paperspleaselink">
-  <a href="https://theguild123.github.io/AMAssets/papersplease.html" target="_blank">Secret unfinished prototype!</a>
-  </div>
 </body>
 </html>
